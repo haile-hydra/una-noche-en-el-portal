@@ -2,17 +2,35 @@
 
 # Una noche en el portal
 
-Suspense narrativo de 5 minutos: eres el portero de noche en Madrid, solo con cámaras e interfono. Carmen, del 4ºB, pide cosas sencillas… pero el 4ºB está vacío desde 2016. Dos finales según tu amabilidad, con susto si apagas la luz.
+Terror narrativo de tres noches en Madrid. Eres el portero nocturno: solo tienes cámaras, un interfono y las luces del edificio. Carmen, del 4ºB, te pide cosas pequeñas… pero ese piso lleva vacío desde 2016.
 
-**▶ Jugar / probar:** https://haile-hydra.itch.io/una-noche-en-el-portal
+La regla es sencilla y terrible:
+
+- **Si dejas todas las luces encendidas, Carmen baja la escalera.**
+- **Si niegas sus exigencias, no te acepta como portero.**
+- **Después del susto, el portero se va.**
+
+**▶ Jugar gratis:** https://haile-hydra.itch.io/una-noche-en-el-portal
+
+## Las tres noches
+
+1. **La luz que queda** — aprende la rutina, conoce a Carmen y decide si merece la pena encenderlo todo.
+2. **La voz falsa** — cámaras más rápidas, cuadro de luces y una voz que imita a Carmen para que apagues y abras.
+3. **La última ronda** — apagón, buzones imposibles, orden de luces bajo presión y la bajada final.
+
+Desafíos progresivos de vigilancia y memoria, sustos fuertes sin gore, tres finales y 12–15 minutos de partida.
 
 ## Cómo jugar
 
-Toca las opciones en cada escena, vigila las cámaras y decide a quién ayudas. Aviso: parpadeos y un susto en el final oscuro, con opción de reducirlos o saltarlo.
+Toca las opciones, vigila la cámara que parpadea y repite el orden de luces. Se juega con un dedo en el móvil o con ratón/teclado. Aviso: parpadeos, silencio repentino y sustos; puedes reducir el parpadeo o saltar el susto. Auriculares recomendados.
+
+## Opiniones y apoyo
+
+¿Qué noche te ha dado más miedo y qué final te ha tocado? Cuéntalo en los comentarios de itch.io: las opiniones deciden la próxima noche. El juego es gratis; si te ha gustado y te apetece, una donación opcional en itch.io ayuda a crear más. Sin compromiso.
 
 ## Tecnología
 
-HTML5 · Un solo archivo autocontenido · WebAudio
+HTML5 · Un solo archivo autocontenido · WebAudio · Sin servidores ni rastreo
 
 ## IA
 
