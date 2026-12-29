@@ -12,6 +12,10 @@ La regla es sencilla y terrible:
 
 **▶ Jugar gratis:** https://haile-hydra.itch.io/una-noche-en-el-portal
 
+## Versión 8
+
+Carmen desciende la escalera en cuatro fases con imágenes nuevas, silueta en el pasillo, puerta del 4ºB, interfono y Pretinha reaccionando al peligro.
+
 ## Las tres noches
 
 1. **La luz que queda** — aprende la rutina, conoce a Carmen y decide si merece la pena encenderlo todo.
@@ -22,7 +26,7 @@ Desafíos progresivos de vigilancia y memoria, sustos fuertes sin gore, tres fin
 
 ## Cómo jugar
 
-Toca las opciones, vigila la cámara que parpadea y repite el orden de luces. Se juega con un dedo en el móvil o con ratón/teclado. Aviso: parpadeos, silencio repentino y sustos; puedes reducir el parpadeo o saltar el susto. Auriculares recomendados.
+Toca las opciones, vigila la cámara que parpadea y repite el orden de luces. Se juega con un dedo en el móvil o con ratón/teclado. Aviso: parpadeos, silencio repentino y sustos fuertes. Auriculares recomendados.
 
 ## Opiniones y apoyo
 
